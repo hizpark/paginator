@@ -2,13 +2,13 @@
 
 > PHP pagination made easy
 
-![License](https://img.shields.io/github/license/hizpark/paginator?style=flat-square)
-![Latest Version](https://img.shields.io/packagist/v/hizpark/paginator?style=flat-square)
+![License](https://img.shields.io/github/license/changhorizon/paginator?style=flat-square)
+![Latest Version](https://img.shields.io/packagist/v/changhorizon/paginator?style=flat-square)
 ![PHP Version](https://img.shields.io/badge/php-8.2--8.4-blue?style=flat-square)
 ![Static Analysis](https://img.shields.io/badge/static_analysis-PHPStan-blue?style=flat-square)
 ![Tests](https://img.shields.io/badge/tests-PHPUnit-brightgreen?style=flat-square)
-[![codecov](https://codecov.io/gh/hizpark/paginator/branch/main/graph/badge.svg)](https://codecov.io/gh/hizpark/paginator)
-![CI](https://github.com/hizpark/paginator/actions/workflows/ci.yml/badge.svg?style=flat-square)
+[![codecov](https://codecov.io/gh/changhorizon/paginator/branch/main/graph/badge.svg)](https://codecov.io/gh/changhorizon/paginator)
+![CI](https://github.com/changhorizon/paginator/actions/workflows/ci.yml/badge.svg?style=flat-square)
 
 Flexible pagination for PHP applications.
 
@@ -23,7 +23,7 @@ Flexible pagination for PHP applications.
 ## 📦 安装
 
 ```bash
-composer require hizpark/paginator
+composer require changhorizon/paginator
 ```
 
 ## 📂 目录结构

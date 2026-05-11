@@ -1,5 +1,5 @@
 {
-    "name": "hizpark/paginator",
+    "name": "changhorizon/paginator",
     "description": "Flexible pagination utility for PHP applications",
     "keywords": [
         "pagination",
@@ -28,12 +28,12 @@
     },
     "autoload": {
         "psr-4": {
-            "Hizpark\\Paginator\\": "src/"
+            "ChangHorizon\\Paginator\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Hizpark\\Paginator\\Tests\\": "tests/"
+            "ChangHorizon\\Paginator\\Tests\\": "tests/"
         }
     },
     "scripts": {

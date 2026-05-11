@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Hizpark\Paginator;
+namespace ChangHorizon\Paginator;
 
 use InvalidArgumentException;
 

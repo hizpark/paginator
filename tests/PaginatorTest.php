@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Hizpark\Paginator\Tests;
+namespace ChangHorizon\Paginator\Tests;
 
-use Hizpark\Paginator\Paginator;
+use ChangHorizon\Paginator\Paginator;
 use InvalidArgumentException;
 use PHPUnit\Framework\TestCase;
 
