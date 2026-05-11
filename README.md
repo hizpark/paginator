@@ -38,7 +38,7 @@ src
 ### 示例 1：基础分页导航
 
 ```php
-use Hizpark\Paginator\Paginator;
+use ChangHorizon\Paginator\Paginator;
 
 // 假设总共有 120 条记录，每页 10 条，当前在第 5 页
 $paginator = new Paginator(totalRows: 120, pageSize: 10, pageNumber: 5);
@@ -61,7 +61,7 @@ print_r($paginator->pageNumbers());
 ### 示例 2：结合数据库查询分页
 
 ```php
-use Hizpark\Paginator\Paginator;
+use ChangHorizon\Paginator\Paginator;
 use PDO;
 
 // 假设数据库有 120 条记录，每页 10 条，当前第 3 页
@@ -132,3 +132,29 @@ composer test:coverage
 ## 📜 License
 
 MIT License. See the [LICENSE](LICENSE) file for details.
+
+## 📐 接口说明
+
+### Paginator
+
+```php
+namespace ChangHorizon\Paginator;
+
+class Paginator
+{
+    public function __construct(int $totalRows, int $pageSize, int $pageNumber = 1);
+    public function totalPages(): int;
+    public function currentPage(): int;
+    public function firstPage(): int;
+    public function lastPage(): int;
+    public function prevNumber(): ?int;
+    public function nextNumber(): ?int;
+    public function hasPrev(): bool;
+    public function hasNext(): bool;
+    public function limitForQuery(): int;
+    public function offsetForQuery(): int;
+    public function queryRange(): array;
+    public function pageNumbers(int $showLength = 7): array;
+}
+```
+
